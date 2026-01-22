@@ -1,0 +1,8 @@
+# PyInstaller files
+build/
+dist/
+*.spec
+
+# IDE files
+__pycache__/
+*.pyc
