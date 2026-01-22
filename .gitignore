@@ -1,6 +1,5 @@
 # PyInstaller files
 build/
-dist/
 *.spec
 
 # IDE files
